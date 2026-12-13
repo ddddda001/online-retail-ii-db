@@ -1,0 +1,3 @@
+5942 строк
+PASS: operator insert, upsert, parameterized read and transaction rollback
+PASS: CSV header, all 5942 rows and every field match the materialized view

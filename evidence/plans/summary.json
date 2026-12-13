@@ -1,0 +1,182 @@
+{
+  "server": "PostgreSQL 18.7 on x86_64-suse-linux-gnu, compiled by gcc (SUSE Linux) 16.2.1 20261106, 64-bit",
+  "settings": {
+    "jit": "off",
+    "max_parallel_workers_per_gather": 0,
+    "work_mem": "96MB",
+    "shared_buffers": "512MB"
+  },
+  "before": {
+    "1": {
+      "initial_ms": 562.346,
+      "initial_reads": 14110,
+      "evicted": 14199,
+      "ms": 551.193,
+      "hits": 27629,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "CTE Scan",
+        "Index Scan",
+        "Seq Scan",
+        "Subquery Scan"
+      ],
+      "indexes": [
+        "customers_pkey"
+      ],
+      "rows": 5.0
+    },
+    "2": {
+      "initial_ms": 454.131,
+      "initial_reads": 13570,
+      "evicted": 14119,
+      "ms": 448.153,
+      "hits": 13570,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan",
+        "Subquery Scan"
+      ],
+      "indexes": [],
+      "rows": 34776.0
+    },
+    "3": {
+      "initial_ms": 730.524,
+      "initial_reads": 13520,
+      "evicted": 13571,
+      "ms": 717.679,
+      "hits": 13520,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan"
+      ],
+      "indexes": [],
+      "rows": 43.0
+    },
+    "5": {
+      "initial_ms": 4.553,
+      "initial_reads": 286,
+      "evicted": 13525,
+      "ms": 3.452,
+      "hits": 286,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan"
+      ],
+      "indexes": [],
+      "rows": 10.0
+    },
+    "7": {
+      "initial_ms": 443.893,
+      "initial_reads": 13563,
+      "evicted": 288,
+      "ms": 432.781,
+      "hits": 13563,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan"
+      ],
+      "indexes": [],
+      "rows": 325.0
+    }
+  },
+  "after": {
+    "1": {
+      "initial_ms": 264.013,
+      "initial_reads": 7763,
+      "evicted": 14446,
+      "ms": 254.175,
+      "hits": 9187,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "CTE Scan",
+        "Index Only Scan",
+        "Index Scan",
+        "Seq Scan",
+        "Subquery Scan"
+      ],
+      "indexes": [
+        "customers_pkey",
+        "retail_pending_customer",
+        "retail_sales_date"
+      ],
+      "rows": 5.0
+    },
+    "2": {
+      "initial_ms": 456.992,
+      "initial_reads": 13570,
+      "evicted": 7778,
+      "ms": 437.663,
+      "hits": 13570,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan",
+        "Subquery Scan"
+      ],
+      "indexes": [],
+      "rows": 34776.0
+    },
+    "3": {
+      "initial_ms": 750.59,
+      "initial_reads": 13520,
+      "evicted": 13570,
+      "ms": 731.249,
+      "hits": 13520,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan"
+      ],
+      "indexes": [],
+      "rows": 43.0
+    },
+    "5": {
+      "initial_ms": 3.817,
+      "initial_reads": 286,
+      "evicted": 13528,
+      "ms": 3.486,
+      "hits": 286,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Seq Scan"
+      ],
+      "indexes": [],
+      "rows": 10.0
+    },
+    "7": {
+      "initial_ms": 344.43,
+      "initial_reads": 4872,
+      "evicted": 288,
+      "ms": 333.539,
+      "hits": 28400,
+      "reads": 0,
+      "temp_read": 0,
+      "temp_written": 0,
+      "scans": [
+        "Index Only Scan",
+        "Index Scan"
+      ],
+      "indexes": [
+        "customers_customer_hash_key",
+        "retail_sales_customer_date"
+      ],
+      "rows": 325.0
+    }
+  }
+}
